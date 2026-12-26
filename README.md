@@ -11,11 +11,11 @@ An immersive, browser-based 3D endless-runner inspired by Subway Surfers. Built 
   <img src="https://img.shields.io/badge/Firebase-Cloud%20Integration-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
 </p>
 
-**🎮 Play Online:** [Subway Surfers 3D](https://rmy4143.github.io/Subway-Surfers/)
+**🎮 Play  Online:** [Subway Surfers 3D](https://rmy4143.github.io/Subway-Surfers/)
 
 **📂 Source Code:** [Rmy4143/Subway-Surfers](https://github.com/Rmy4143/Subway-Surfers)
 
-> **Note:** The live game link requires a successful GitHub Pages deployment. Firebase authentication and cloud features require valid project configuration.
+> **Note:** The live   game link requires a successful GitHub Pages deployment. Firebase authentication and cloud features require valid project configuration.
 
 ---
 
